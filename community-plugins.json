@@ -76690,5 +76690,12 @@
     "author": "Pengyuan Min",
     "description": "Import papers and accessible PDFs, create reading notes, and optionally translate abstracts and fetch method figures. - This plugin has not been manually reviewed by Obsidian staff.",
     "repo": "bit-penry/Paper-Bridge"
+  },
+  {
+    "id": "painted-status-bar-stopwatch",
+    "name": "Painted Status Bar Clock and Stopwatch",
+    "author": "PoeticPolytech",
+    "description": "Customizable 12/24h status bar clock, optional session stopwatch, and optional status bar styling with accent color.",
+    "repo": "PoeticPolytech/painted-status-bar-stopwatch"
   }
 ]
